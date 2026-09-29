@@ -1,0 +1,84 @@
+{
+  "redirects": [
+    {
+      "source": "/About.html",
+      "destination": "/#about-more",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/#about-more",
+      "permanent": true
+    },
+    {
+      "source": "/Service.html",
+      "destination": "/#windscreen-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/Single-Service1.html",
+      "destination": "/#body-glass",
+      "permanent": true
+    },
+    {
+      "source": "/Single-Service2.html",
+      "destination": "/#chip-repair",
+      "permanent": true
+    },
+    {
+      "source": "/Testimonials.html",
+      "destination": "/#more-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/#contact-section",
+      "permanent": true
+    },
+    {
+      "source": "/windscreen-replacement.html",
+      "destination": "/#windscreen-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/body-glass.html",
+      "destination": "/#body-glass",
+      "permanent": true
+    },
+    {
+      "source": "/chip-repair.html",
+      "destination": "/#chip-repair",
+      "permanent": true
+    },
+    {
+      "source": "/mobile-service.html",
+      "destination": "/#mobile-service",
+      "permanent": true
+    },
+    {
+      "source": "/adas-calibration.html",
+      "destination": "/#adas-calibration",
+      "permanent": true
+    },
+    {
+      "source": "/insurance-winz.html",
+      "destination": "/#insurance-winz",
+      "permanent": true
+    },
+    {
+      "source": "/windscreen-info.html",
+      "destination": "/#windscreen-info",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/#terms",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/#privacy",
+      "permanent": true
+    }
+  ]
+}
