@@ -139,10 +139,18 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
     },
     {
       "@type": "Question",
+      "name": "What are your opening hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are open 8:30am to 5pm. Call 0800 367 264 to book a time at the workshop or for our mobile team to come to you."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do you work with insurance claims?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We welcome insurance work and can help you through the claim details. Have your policy information ready when you call."
+        "text": "Yes. We work alongside insurance-approved partners and can help you through the claim. Have your policy information ready when you call."
       }
     },
     {
@@ -174,7 +182,23 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
       "name": "Do I need ADAS camera recalibration after a windscreen replacement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Many modern vehicles need their ADAS cameras recalibrated after a windscreen replacement, because even a few millimetres of difference in the new glass position can affect lane-keeping, forward collision and other camera-based safety systems. Auto Mobile Glass checks whether your vehicle needs calibration as part of the job and can carry it out for late-model vehicles, something not every Northland glass company offers."
+        "text": "Many modern vehicles need their ADAS cameras recalibrated after a windscreen replacement, because even a few millimetres of difference in the new glass position can affect lane-keeping, forward collision and other camera-based safety systems. Auto Mobile Glass does ADAS calibration in house, covering about 96% of the vehicle range, and checks whether your vehicle needs it as part of the job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you do ADAS calibration in Ruakākā?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We do ADAS calibration in house for vehicles in Ruakākā and across Northland, and we cover about 96% of the vehicle range. Call 0800 367 264 with your make and model to check yours."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you guarantee your glass work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Our glass workmanship is guaranteed for as long as you own the vehicle."
       }
     },
     {
@@ -199,6 +223,14 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Often, yes. A crack anywhere inside the critical vision area directly ahead of the driver will fail a WOF, and cracks elsewhere on the windscreen fail once they pass about 150mm or the glass is otherwise too damaged to see through safely. If you are not sure whether your damage will pass, Auto Mobile Glass can check it and advise whether a repair or full replacement is the safer option."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long has Auto Mobile Glass been in business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Auto Mobile Glass has been in business for 8 years, and the team brings over 20 years of auto glazing experience."
       }
     }
   ]
@@ -236,7 +268,8 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 .amg-about-more-body .amg-service-media img{display:block;width:100%;height:auto;max-height:220px;object-fit:cover;border-radius:8px}
 .amg-about-more-body .amg-service-gallery{display:flex;gap:10px;flex-wrap:wrap;max-width:none;flex:1 1 100%}
 .amg-about-more-body .amg-service-gallery img{width:110px;height:110px;object-fit:cover;border-radius:8px;flex:0 0 auto}
-</style></head>
+</style><style id="amg-hero-adas-style">.amg-hero-adas{display:inline-flex;align-items:center;gap:10px;background:#2f73c8;color:#fff;font-weight:700;font-size:15px;line-height:1.4;padding:10px 16px;border-radius:8px;margin:0 0 22px}</style>
+</head>
 <body class="amg-home" id="top">
 <div aria-label="Loading Auto Mobile Glass" class="site-loader" hidden="" id="site-loader" role="status">
 <img alt="Auto Mobile Glass" fetchpriority="high" src="assets/images/Logo/amglogo_white.webp" width="320"/>
@@ -381,7 +414,8 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 <div id="amg-new-hero-copy">
 <p class="amg-hero-eyebrow">Auto Mobile Glass · Northland</p>
 <h1 id="hero-title">Windscreen repair. Replacement. Done right.</h1>
-<p class="amg-hero-description">Local specialists with over 20 years of auto glazing experience. Visit our workshop or let our mobile team come to you.</p>
+<p class="amg-hero-description">Local specialists, 8 years in business, with over 20 years of auto glazing experience. Visit our workshop or let our mobile team come to you.</p>
+<p class="amg-hero-adas"><i aria-hidden="true" class="fas fa-video"></i> In-house ADAS calibration, covering about 96% of vehicles</p>
 <div id="amg-new-hero-actions">
 <a class="amg-hero-primary" href="#contact-section">Get in touch <span aria-hidden="true">↗</span></a>
 <a class="amg-hero-phone" href="tel:0800367264">Call 0800 367 264</a>
@@ -445,6 +479,16 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 <!-- ==================== Services Area (Start) ==================== -->
 <section class="amg-services-section" id="services"><div class="amg-section-inner"><div class="amg-section-kicker">OUR SERVICES</div><h2>Vehicle glass, explained.</h2><div class="amg-service-grid">
 <div class="amg-service-card">
+<div class="amg-service-card-icon"><i class="fas fa-video"></i></div>
+<h3>ADAS calibration</h3>
+<div class="amg-service-card-meta">In house · about 96% of vehicles</div>
+<p class="amg-service-card-teaser">We calibrate driver-assistance cameras in house after a windscreen change, covering about 96% of the vehicle range, including here in Ruakākā.</p>
+<details class="amg-service-more">
+<summary>More detail</summary>
+<div class="amg-service-more-body"><div class="amg-service-row amg-service-row-text"><div class="amg-service-copy"><h3>ADAS camera calibration after windscreen replacement</h3><p>Some modern vehicles need their driver-assistance cameras calibrated after a windscreen change. Auto Mobile Glass does ADAS calibration in house and covers about 96% of the vehicle range. Call with your make and model and we will confirm what your vehicle needs.</p><h3>Why does calibration matter?</h3><p>ADAS cameras support features such as lane keeping and emergency braking. Calibration requirements vary by make and model, so call with your vehicle details before relying on these systems after glass work.</p></div></div></div>
+</details>
+</div>
+<div class="amg-service-card">
 <div class="amg-service-card-icon"><i class="fas fa-car"></i></div>
 <h3>Windscreen replacement</h3>
 <div class="amg-service-card-meta">30 min - 1.5 hrs</div>
@@ -485,23 +529,13 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 </details>
 </div>
 <div class="amg-service-card">
-<div class="amg-service-card-icon"><i class="fas fa-video"></i></div>
-<h3>ADAS calibration</h3>
-<div class="amg-service-card-meta">Late-model vehicles</div>
-<p class="amg-service-card-teaser">Some modern vehicles need their driver-assistance cameras calibrated after a windscreen change.</p>
-<details class="amg-service-more">
-<summary>More detail</summary>
-<div class="amg-service-more-body"><div class="amg-service-row amg-service-row-text"><div class="amg-service-copy"><h3>ADAS camera calibration after windscreen replacement</h3><p>Some modern vehicles need their driver-assistance cameras calibrated after a windscreen change. Auto Mobile Glass can confirm what your vehicle requires and discuss the next step.</p><h3>Why does calibration matter?</h3><p>ADAS cameras support features such as lane keeping and emergency braking. Calibration requirements vary by make and model, so call with your vehicle details before relying on these systems after glass work.</p></div></div></div>
-</details>
-</div>
-<div class="amg-service-card">
 <div class="amg-service-card-icon"><i class="fas fa-file-shield"></i></div>
 <h3>Insurance & WINZ</h3>
-<div class="amg-service-card-meta">Claims handled for you</div>
-<p class="amg-service-card-teaser">Auto Mobile Glass welcomes insurance claims and can provide Work and Income quotes.</p>
+<div class="amg-service-card-meta">Help with your claim</div>
+<p class="amg-service-card-teaser">We work alongside insurance-approved partners, help you through your claim, and can provide Work and Income quotes.</p>
 <details class="amg-service-more">
 <summary>More detail</summary>
-<div class="amg-service-more-body"><div class="amg-service-row amg-service-row-text"><div class="amg-service-copy"><h3>Insurance claims and Work and Income quotes</h3><p>Auto Mobile Glass welcomes insurance claims and can provide Work and Income quotes. Confirm your policy, eligibility, excess and paperwork with the team before booking.</p></div></div></div>
+<div class="amg-service-more-body"><div class="amg-service-row amg-service-row-text"><div class="amg-service-copy"><h3>Insurance claims and Work and Income quotes</h3><p>Auto Mobile Glass welcomes insurance claims. We work alongside insurance-approved partners and can help you through the claim. We can also provide Work and Income quotes. Confirm your policy, eligibility, excess and paperwork with the team before booking.</p></div></div></div>
 </details>
 </div>
 </div></div></section>
@@ -543,16 +577,20 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 <div class="amg-section-inner">
 <div class="amg-section-kicker">FAQ</div><h2 id="amg-faq-title">Frequently Asked Questions</h2>
 <div class="amg-faq-grid">
-<details open=""><summary>Can you come to me?</summary><p>Yes. Auto Mobile Glass is fully mobile across Whangarei, Ruakaka, Bream Bay and surrounding Northland areas. We will confirm a safe work location when you book.</p></details>
+<details open><summary>Can you come to me?</summary><p>Yes. Auto Mobile Glass is fully mobile across Whangarei, Ruakaka, Bream Bay and surrounding Northland areas. We will confirm a safe work location when you book.</p></details>
 <details><summary>How long does a windscreen replacement take?</summary><p>Most replacements take around 30 minutes to 1.5 hours, depending on the vehicle and the glass required. We will give you a clear time estimate before starting.</p></details>
-<details><summary>Do you work with insurance claims?</summary><p>Yes. We welcome insurance work and can help you through the claim details. Have your policy information ready when you call.</p></details>
+<details><summary>What are your opening hours?</summary><p>We are open 8:30am to 5pm. Call 0800 367 264 to book a time at the workshop or for our mobile team to come to you.</p></details>
+<details><summary>Do you work with insurance claims?</summary><p>Yes. We work alongside insurance-approved partners and can help you through the claim. Have your policy information ready when you call.</p></details>
 <details><summary>Can you repair a small chip?</summary><p>Often, yes. A chip should be checked early before it spreads. Send us a photo or call 0800 367 264 and we will advise the best next step.</p></details>
 <details><summary>Where are your workshops?</summary><p>You can find us at Unit 3, 17 Gumdigger Place, Raumanga, Whangarei, and 470 Marsden Point Road, Ruakaka. Call ahead to arrange an appointment at the location that suits you.</p></details>
 <details><summary>Do you replace side windows and other vehicle glass?</summary><p>Yes. Alongside windscreens, we offer vehicle body glass replacement. Tell us which window is damaged and your vehicle details so we can check the glass required and arrange the work.</p></details>
-<details><summary>Do I need ADAS camera recalibration after a windscreen replacement?</summary><p>Many modern vehicles need their ADAS cameras recalibrated after a windscreen replacement, because even a few millimetres of difference in the new glass position can affect lane-keeping, forward collision and other camera-based safety systems. Auto Mobile Glass checks whether your vehicle needs calibration as part of the job and can carry it out for late-model vehicles, something not every Northland glass company offers.</p></details>
+<details><summary>Do I need ADAS camera recalibration after a windscreen replacement?</summary><p>Many modern vehicles need their ADAS cameras recalibrated after a windscreen replacement, because even a few millimetres of difference in the new glass position can affect lane-keeping, forward collision and other camera-based safety systems. Auto Mobile Glass does ADAS calibration in house, covering about 96% of the vehicle range, and checks whether your vehicle needs it as part of the job.</p></details>
+<details><summary>Do you do ADAS calibration in Ruakākā?</summary><p>Yes. We do ADAS calibration in house for vehicles in Ruakākā and across Northland, and we cover about 96% of the vehicle range. Call 0800 367 264 with your make and model to check yours.</p></details>
+<details><summary>Do you guarantee your glass work?</summary><p>Yes. Our glass workmanship is guaranteed for as long as you own the vehicle.</p></details>
 <details><summary>Can you provide a quote for Work and Income?</summary><p>Yes. We can provide quotes for Work and Income. Contact our team with your vehicle details and the work needed, and let us know you require a Work and Income quote.</p></details>
 <details><summary>How much will my glass repair or replacement cost?</summary><p>Contact us for a quote for your vehicle and the glass work required. Let us know whether you need a repair or replacement and whether you plan to make an insurance claim.</p></details>
 <details><summary>Will a cracked windscreen fail a WOF in New Zealand?</summary><p>Often, yes. A crack anywhere inside the critical vision area directly ahead of the driver will fail a WOF, and cracks elsewhere on the windscreen fail once they pass about 150mm or the glass is otherwise too damaged to see through safely. If you are not sure whether your damage will pass, Auto Mobile Glass can check it and advise whether a repair or full replacement is the safer option.</p></details>
+<details><summary>How long has Auto Mobile Glass been in business?</summary><p>Auto Mobile Glass has been in business for 8 years, and the team brings over 20 years of auto glazing experience.</p></details>
 </div>
 </div>
 </section>
@@ -620,14 +658,14 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 </div>
 </section>
 <section aria-labelledby="amg-contact-title" class="amg-contact-section" id="contact-section">
-<div class="amg-section-inner"><div class="amg-contact-grid"><div><div class="amg-section-kicker">FIND YOUR NEAREST TEAM</div><h2 id="amg-contact-title">Book a mobile glass service.</h2><p>Call or email the team and we will get you safely back on the road.</p><div class="amg-contact-actions"><a class="amg-contact-button" href="tel:0800367264">Call 0800 367 264</a><a class="amg-contact-button amg-contact-email" href="mailto:contact@automobileglass.co.nz">Email the team</a></div><p class="amg-contact-details"><a href="mailto:contact@automobileglass.co.nz">contact@automobileglass.co.nz</a><br/>Unit 3, 17 Gumdigger Place, Raumanga, Whangarei<br/>470 Marsden Point Road, Ruakaka</p></div><div class="amg-map-grid"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Unit+3,+17+Gumdigger+Place,+Raumanga,+Whangarei&amp;output=embed" title="Auto Mobile Glass Whangarei location"></iframe><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=470+Marsden+Point+Road,+Ruakaka,+New+Zealand&amp;output=embed" title="Auto Mobile Glass Ruakaka location"></iframe></div></div></div>
+<div class="amg-section-inner"><div class="amg-contact-grid"><div><div class="amg-section-kicker">FIND YOUR NEAREST TEAM</div><h2 id="amg-contact-title">Book a mobile glass service.</h2><p>Call or email the team and we will get you safely back on the road.</p><div class="amg-contact-actions"><a class="amg-contact-button" href="tel:0800367264">Call 0800 367 264</a><a class="amg-contact-button amg-contact-email" href="mailto:contact@automobileglass.co.nz">Email the team</a></div><p class="amg-contact-details"><a href="mailto:contact@automobileglass.co.nz">contact@automobileglass.co.nz</a><br/>Unit 3, 17 Gumdigger Place, Raumanga, Whangarei<br/>470 Marsden Point Road, Ruakaka<br/>Open 8:30am to 5pm</p></div><div class="amg-map-grid"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Unit+3,+17+Gumdigger+Place,+Raumanga,+Whangarei&amp;output=embed" title="Auto Mobile Glass Whangarei location"></iframe><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=470+Marsden+Point+Road,+Ruakaka,+New+Zealand&amp;output=embed" title="Auto Mobile Glass Ruakaka location"></iframe></div></div></div>
 </section>
 <!-- ==================== Footer Area (Start) ==================== -->
 <footer class="footer" style="background:#101317;padding:60px 6% 0">
 <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:40px;max-width:1240px;margin:0 auto">
 <div>
 <a class="logo" href="#top"><img alt="Auto Mobile Glass logo" src="./assets/images/Logo/amglogo_white.webp" style="height:48px;width:auto"/></a>
-<p style="color:#a9b0b8;font-size:15px;line-height:1.7;margin:18px 0;max-width:440px">Family owned, 20+ years auto glazing experience. Fully mobile across Northland, with a workshop in Raumanga.</p>
+<p style="color:#a9b0b8;font-size:15px;line-height:1.7;margin:18px 0;max-width:440px">Family owned, 8 years in business, 20+ years auto glazing experience. Glass workmanship guaranteed for as long as you own your vehicle. Fully mobile across Northland, with a workshop in Raumanga.</p>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px">
 <a href="#services" style="border:1px solid #ffffff35;color:#fff;padding:8px 16px;border-radius:999px;font-size:13px;text-decoration:none">Windscreen replacement</a>
 <a href="#services" style="border:1px solid #ffffff35;color:#fff;padding:8px 16px;border-radius:999px;font-size:13px;text-decoration:none">Chip repair</a>
@@ -649,6 +687,7 @@ html{scroll-padding-top:110px}.amg-info-tab{background:#25282d;border:1px solid 
 <div><i class="fas fa-envelope" style="width:18px;color:#a9c8f5"></i> <span class="gmail">contact@automobileglass.co.nz</span></div>
 <div><i class="fas fa-location-dot" style="width:18px;color:#a9c8f5"></i> Unit 3, 17 Gumdigger Place, Raumanga, Whangarei</div>
 <div><i class="fas fa-location-dot" style="width:18px;color:#a9c8f5"></i> 470 Marsden Point Road, Ruakaka</div>
+<div><i class="fas fa-clock" style="width:18px;color:#a9c8f5"></i> Open 8:30am to 5pm</div>
 </div>
 </div>
 </div>
